@@ -108,7 +108,7 @@ const previews: Partial<Record<DemoId, string[]>> = {
   "tabular-numbers": [
     "桁を揃え、数値の変化で表示幅が動くのを抑える。",
     "数字の幅を揃える",
-    "等幅の数字 / 通常の数字"
+    "等幅の数字 / 比例幅の数字"
   ],
   "drop-cap": [
     "本文の最初の一文字を大きく組む。",
